@@ -1,0 +1,36 @@
+name: Bug report
+description: Report something that is not working as expected.
+title: "[Bug]: "
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: "Thanks for reporting this. Share only information that is safe to make public."
+  - type: input
+    id: summary
+    attributes:
+      label: What happened?
+      description: A short, clear summary of the problem.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: Steps to reproduce
+      description: What steps cause the problem?
+      placeholder: 1. ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Helpful context
+      description: Include the repository, environment, and screenshots or logs if relevant. Remove private information first.
+    validations:
+      required: false
